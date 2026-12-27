@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sethr7396-spec.github.io/jugal-armwrestling/sitemap.xml
