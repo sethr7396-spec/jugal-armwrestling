@@ -19,14 +19,17 @@
   <meta property="og:description" content="District Champion arm wrestler from Bargarh, Odisha competing in the Under 50 KG weight category. Follow @realmexuserrr." />
   <meta property="og:url" content="https://sethr7396-spec.github.io/jugal-armwrestling/" />
   <meta property="og:site_name" content="Jugal Seth Athlete Profile" />
+  <meta property="og:image" content="https://sethr7396-spec.github.io/jugal-armwrestling/images/jugal-seth-training.jpg" />
+  <meta property="og:image:alt" content="Jugal Seth (Jugalseth) — Under 50 KG Arm Wrestler from Bargarh, Odisha gym training photo" />
   <meta property="profile:first_name" content="Jugal" />
   <meta property="profile:last_name" content="Seth" />
   <meta property="profile:username" content="realmexuserrr" />
 
   <!-- Twitter Card Tags -->
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Jugal Seth (Jugalseth) | District Champion • Under 50 KG Arm Wrestler" />
   <meta name="twitter:description" content="District Champion arm wrestler from Bargarh, Odisha competing in the Under 50 KG category." />
+  <meta name="twitter:image" content="https://sethr7396-spec.github.io/jugal-armwrestling/images/jugal-seth-training.jpg" />
 
   <!-- JSON-LD Schema Markup -->
   <script type="application/ld+json">
@@ -36,6 +39,7 @@
     "name": "Jugal Seth",
     "alternateName": "Jugalseth",
     "url": "https://sethr7396-spec.github.io/jugal-armwrestling/",
+    "image": "https://sethr7396-spec.github.io/jugal-armwrestling/images/jugal-seth-training.jpg",
     "jobTitle": "Arm Wrestler",
     "description": "Jugal Seth (Jugalseth) is a District Champion Indian arm wrestler from Bargarh, Odisha, competing in the Under 50 KG weight category.",
     "award": "District Champion — Arm Wrestling (Under 50 KG)",
@@ -174,6 +178,21 @@
     tr:last-child td { border-bottom: none; }
     .badge { padding: 3px 9px; border-radius: 999px; background: var(--green-bg); color: #86efac; font-size: 0.78rem; font-weight: 700; }
 
+    .media-grid {
+      display: grid; grid-template-columns: minmax(0, 380px) 1fr; gap: 20px; align-items: center;
+    }
+    .photo-frame {
+      overflow: hidden; border-radius: 12px; border: 1px solid var(--border);
+      background: #0d1115;
+    }
+    .photo-frame img {
+      display: block; width: 100%; height: auto;
+    }
+    .caption {
+      font-size: 0.82rem; color: var(--muted); padding: 10px 12px;
+      border-top: 1px solid var(--border);
+    }
+
     footer {
       border-top: 1px solid var(--border); margin-top: 32px; padding: 24px 0 36px;
       color: var(--muted); font-size: 0.88rem;
@@ -182,7 +201,7 @@
     footer a { color: var(--green); font-weight: 600; }
 
     @media (max-width: 780px) {
-      .hero, .grid2, .grid3 { grid-template-columns: 1fr; }
+      .hero, .grid2, .grid3, .media-grid { grid-template-columns: 1fr; }
       .stats { grid-template-columns: repeat(2, 1fr); }
     }
   </style>
@@ -195,6 +214,7 @@
         <a href="#bio">Bio</a>
         <a href="#training">Training</a>
         <a href="#records">Records</a>
+        <a href="#progress">Progress</a>
         <a href="#connect">Connect</a>
       </nav>
     </div>
@@ -324,6 +344,32 @@
             </tr>
           </tbody>
         </table>
+      </div>
+    </section>
+
+    <section id="progress">
+      <h2 class="title">Training &amp; Progress</h2>
+      <p class="sub">Gym conditioning and strength progress — Bargarh, Odisha.</p>
+      <div class="card media-grid">
+        <figure class="photo-frame">
+          <img
+            src="images/jugal-seth-training.jpg"
+            alt="Jugal Seth (Jugalseth) — District Champion Under 50 KG Arm Wrestler from Bargarh, Odisha training in the gym"
+            width="628"
+            height="1024"
+            loading="lazy"
+          />
+          <figcaption class="caption">Gym Training • Shot on Realme 13+ 5G</figcaption>
+        </figure>
+        <div>
+          <h3>Consistent Work for the Table</h3>
+          <p>
+            Staying under 50 KG while building forearm, wrist, and upper-body strength takes
+            disciplined gym sessions and smart recovery. More progress photos, match clips, and
+            video highlights will be added here as training moves toward upcoming Odisha
+            competitions.
+          </p>
+        </div>
       </div>
     </section>
 
