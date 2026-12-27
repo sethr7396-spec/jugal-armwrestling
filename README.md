@@ -1,6 +1,6 @@
-# Jugal Sethi (Jugalseth) — Under 50 KG Arm Wrestler | Odisha, India
+# Jugal Seth (Jugalseth) — Under 50 KG Arm Wrestler | Odisha, India
 
-Official athlete profile website for **Jugal Sethi (Jugalseth)**, an Indian arm wrestler from **Bargarh, Odisha**, competing in the **Under 50 KG** weight category.
+Official athlete profile website for **Jugal Seth (Jugalseth)**, an Indian arm wrestler from **Bargarh, Odisha**, competing in the **Under 50 KG** weight category.
 
 ## Links
 - **Live Website:** https://sethr7396-spec.github.io/jugal-armwrestling/
@@ -8,7 +8,7 @@ Official athlete profile website for **Jugal Sethi (Jugalseth)**, an Indian arm 
 - **Google Site:** https://sites.google.com/view/jugal-armwrestling/
 
 ## Athlete Details
-- **Name:** Jugal Sethi (Jugalseth)
+- **Name:** Jugal Seth (Jugalseth)
 - **Sport:** Arm Wrestling
 - **Weight Class:** Under 50 KG
 - **Location:** Bargarh, Odisha, India
