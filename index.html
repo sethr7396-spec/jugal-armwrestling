@@ -13,12 +13,21 @@
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://sethr7396-spec.github.io/jugal-armwrestling/" />
 
+  <!-- Favicon & Site Logo (Google Search, Browser Tab & Home Screen) -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96x96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#080a0c" />
+
   <!-- Open Graph Tags -->
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Jugal Seth (Jugalseth) | District Champion • Under 50 KG Arm Wrestler" />
   <meta property="og:description" content="District Champion arm wrestler from Bargarh, Odisha competing in the Under 50 KG weight category. Follow @realmexuserrr." />
   <meta property="og:url" content="https://sethr7396-spec.github.io/jugal-armwrestling/" />
-  <meta property="og:site_name" content="Jugal Seth Athlete Profile" />
+  <meta property="og:site_name" content="Jugal Seth" />
   <meta property="og:image" content="https://sethr7396-spec.github.io/jugal-armwrestling/images/jugal-seth-training.jpg" />
   <meta property="og:image:alt" content="Jugal Seth (Jugalseth) — Under 50 KG Arm Wrestler from Bargarh, Odisha gym training photo" />
   <meta property="profile:first_name" content="Jugal" />
@@ -31,47 +40,57 @@
   <meta name="twitter:description" content="District Champion arm wrestler from Bargarh, Odisha competing in the Under 50 KG category." />
   <meta name="twitter:image" content="https://sethr7396-spec.github.io/jugal-armwrestling/images/jugal-seth-training.jpg" />
 
-  <!-- JSON-LD Schema Markup -->
+  <!-- JSON-LD Schema Markup (WebSite + Person) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Jugal Seth",
-    "alternateName": "Jugalseth",
-    "url": "https://sethr7396-spec.github.io/jugal-armwrestling/",
-    "image": "https://sethr7396-spec.github.io/jugal-armwrestling/images/jugal-seth-training.jpg",
-    "jobTitle": "Arm Wrestler",
-    "description": "Jugal Seth (Jugalseth) is a District Champion Indian arm wrestler from Bargarh, Odisha, competing in the Under 50 KG weight category.",
-    "award": "District Champion — Arm Wrestling (Under 50 KG)",
-    "nationality": {
-      "@type": "Country",
-      "name": "India"
-    },
-    "homeLocation": {
-      "@type": "Place",
-      "name": "Bargarh, Odisha, India",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Bargarh",
-        "addressRegion": "Odisha",
-        "addressCountry": "IN"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Jugal Seth",
+        "alternateName": "Jugalseth",
+        "url": "https://sethr7396-spec.github.io/jugal-armwrestling/"
+      },
+      {
+        "@type": "Person",
+        "name": "Jugal Seth",
+        "alternateName": "Jugalseth",
+        "url": "https://sethr7396-spec.github.io/jugal-armwrestling/",
+        "image": "https://sethr7396-spec.github.io/jugal-armwrestling/images/jugal-seth-training.jpg",
+        "jobTitle": "Arm Wrestler",
+        "description": "Jugal Seth (Jugalseth) is a District Champion Indian arm wrestler from Bargarh, Odisha, competing in the Under 50 KG weight category.",
+        "award": "District Champion — Arm Wrestling (Under 50 KG)",
+        "nationality": {
+          "@type": "Country",
+          "name": "India"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Bargarh, Odisha, India",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Bargarh",
+            "addressRegion": "Odisha",
+            "addressCountry": "IN"
+          }
+        },
+        "hasOccupation": {
+          "@type": "Occupation",
+          "name": "Arm Wrestling Athlete (Under 50 KG Category)"
+        },
+        "knowsAbout": [
+          "Arm Wrestling",
+          "Under 50 KG Arm Wrestling",
+          "Odisha Arm Wrestling",
+          "Indian Arm Wrestling",
+          "Grip and Strength Training"
+        ],
+        "sameAs": [
+          "https://www.instagram.com/realmexuserrr/",
+          "https://sites.google.com/view/jugal-armwrestling/",
+          "https://github.com/sethr7396-spec/jugal-armwrestling"
+        ]
       }
-    },
-    "hasOccupation": {
-      "@type": "Occupation",
-      "name": "Arm Wrestling Athlete (Under 50 KG Category)"
-    },
-    "knowsAbout": [
-      "Arm Wrestling",
-      "Under 50 KG Arm Wrestling",
-      "Odisha Arm Wrestling",
-      "Indian Arm Wrestling",
-      "Grip and Strength Training"
-    ],
-    "sameAs": [
-      "https://www.instagram.com/realmexuserrr/",
-      "https://sites.google.com/view/jugal-armwrestling/",
-      "https://github.com/sethr7396-spec/jugal-armwrestling"
     ]
   }
   </script>
@@ -107,7 +126,14 @@
       display: flex; justify-content: space-between; align-items: center;
       padding: 14px 0; gap: 12px; flex-wrap: wrap;
     }
-    .logo { font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+    .logo {
+      display: inline-flex; align-items: center; gap: 9px;
+      font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;
+    }
+    .logo img {
+      width: 30px; height: 30px; border-radius: 7px;
+      border: 1px solid rgba(34,197,94,0.35); display: block;
+    }
     .logo span { color: var(--green); }
     .links { display: flex; gap: 14px; font-size: 0.9rem; color: var(--muted); }
     .links a:hover { color: var(--green); }
@@ -209,7 +235,10 @@
 <body>
   <header>
     <div class="wrap nav">
-      <a class="logo" href="#top">Jugal<span>Seth</span></a>
+      <a class="logo" href="#top">
+        <img src="images/favicon-96x96.png" alt="Jugal Seth logo" width="30" height="30" />
+        <span><strong style="color:var(--text);">Jugal</strong>Seth</span>
+      </a>
       <nav class="links" aria-label="Main navigation">
         <a href="#bio">Bio</a>
         <a href="#training">Training</a>
