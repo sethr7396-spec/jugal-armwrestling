@@ -90,6 +90,15 @@
           "https://sites.google.com/view/jugal-armwrestling/",
           "https://github.com/sethr7396-spec/jugal-armwrestling"
         ]
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Jugal Seth — Under 50 KG Arm Wrestling Training Progress",
+        "description": "Arm wrestling belt pronation and rising lift training progress clip by Jugal Seth (Jugalseth), District Champion from Bargarh, Odisha.",
+        "thumbnailUrl": "https://sethr7396-spec.github.io/jugal-armwrestling/images/jugal-seth-progress-poster.jpg",
+        "contentUrl": "https://sethr7396-spec.github.io/jugal-armwrestling/videos/jugal-seth-progress.mp4",
+        "uploadDate": "2026-12-29T00:00:00+05:30",
+        "duration": "PT16S"
       }
     ]
   }
@@ -211,8 +220,11 @@
       overflow: hidden; border-radius: 12px; border: 1px solid var(--border);
       background: #0d1115;
     }
-    .photo-frame img {
+    .photo-frame img, .photo-frame video {
       display: block; width: 100%; height: auto;
+    }
+    .stack {
+      display: grid; gap: 18px;
     }
     .caption {
       font-size: 0.82rem; color: var(--muted); padding: 10px 12px;
@@ -379,25 +391,52 @@
     <section id="progress">
       <h2 class="title">Training &amp; Progress</h2>
       <p class="sub">Gym conditioning and strength progress — Bargarh, Odisha.</p>
-      <div class="card media-grid">
-        <figure class="photo-frame">
-          <img
-            src="images/jugal-seth-training.jpg"
-            alt="Jugal Seth (Jugalseth) — District Champion Under 50 KG Arm Wrestler from Bargarh, Odisha training in the gym"
-            width="826"
-            height="1024"
-            loading="lazy"
-          />
-          <figcaption class="caption">Gym Training • Shot on Realme 13+ 5G</figcaption>
-        </figure>
-        <div>
-          <h3>Consistent Work for the Table</h3>
-          <p>
-            Staying under 50 KG while building forearm, wrist, and upper-body strength takes
-            disciplined gym sessions and smart recovery. More progress photos, match clips, and
-            video highlights will be added here as training moves toward upcoming Odisha
-            competitions.
-          </p>
+      <div class="stack">
+        <div class="card media-grid">
+          <figure class="photo-frame">
+            <img
+              src="images/jugal-seth-training.jpg"
+              alt="Jugal Seth (Jugalseth) — District Champion Under 50 KG Arm Wrestler from Bargarh, Odisha training in the gym"
+              width="826"
+              height="1024"
+              loading="lazy"
+            />
+            <figcaption class="caption">Gym Training • Shot on Realme 13+ 5G</figcaption>
+          </figure>
+          <div>
+            <h3>Consistent Work for the Table</h3>
+            <p>
+              Staying under 50 KG while building forearm, wrist, and upper-body strength takes
+              disciplined gym sessions and smart recovery. More progress photos, match clips, and
+              video highlights will be added here as training moves toward upcoming Odisha
+              competitions.
+            </p>
+          </div>
+        </div>
+
+        <div class="card media-grid">
+          <figure class="photo-frame">
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              poster="images/jugal-seth-progress-poster.jpg"
+              width="720"
+              height="1280"
+              aria-label="Jugal Seth Under 50 KG arm wrestling belt pronation and rising lift training clip"
+            >
+              <source src="videos/jugal-seth-progress.mp4" type="video/mp4" />
+              Your browser does not support HTML5 video playback.
+            </video>
+            <figcaption class="caption">Arm Wrestling Training Clip • Belt Lift (16s)</figcaption>
+          </figure>
+          <div>
+            <h3>Training Progress Video</h3>
+            <p>
+              Belt pronation and rising lift session focused on building wrist stability, forearm
+              power, and static hold strength for the Under 50 KG arm wrestling category.
+            </p>
+          </div>
         </div>
       </div>
     </section>
